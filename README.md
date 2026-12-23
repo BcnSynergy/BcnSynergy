@@ -12,7 +12,7 @@ which helps me understand the user's problem before writing code.
 <a href="https://github.com/BcnSynergy/sf-manager">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BcnSynergy/sf-manager/main/apps/web/public/logo-on-dark.svg">
-    <img src="https://raw.githubusercontent.com/BcnSynergy/sf-manager/main/apps/web/public/logo.svg" alt="SF-Manager logo" width="240">
+    <img src="https://raw.githubusercontent.com/BcnSynergy/sf-manager/main/apps/web/public/logo.svg" alt="SF-Manager logo" width="180">
   </picture>
 </a>
 
