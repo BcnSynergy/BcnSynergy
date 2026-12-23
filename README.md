@@ -9,6 +9,13 @@ which helps me understand the user's problem before writing code.
 
 ## Featured project: SF-Manager
 
+<a href="https://github.com/BcnSynergy/sf-manager">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BcnSynergy/sf-manager/main/apps/web/public/logo-on-dark.svg">
+    <img src="https://raw.githubusercontent.com/BcnSynergy/sf-manager/main/apps/web/public/logo.svg" alt="SF-Manager logo" width="240">
+  </picture>
+</a>
+
 A web app that helps property managers keep up with the fire extinguisher
 reviews required by Spanish regulations: schedules, guided reviews with QR
 codes, and signed, printable records. I built it as my master's thesis in
